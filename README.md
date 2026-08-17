@@ -32,19 +32,13 @@
 
 ## 📚 Projects
 
-- **[claude-code](https://github.com/AmberProof/claude-code)** — AI-powered code generation and analysis
-- **[claude-agent](https://github.com/AmberProof/claude-agent)** — Telegram bot for automated notifications and task management
-- **Automotive diagnostic agent** — AI assistant grounded in real DTC workshop experience, not scraped forum guesses
-
-## 📈 Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=AmberProof&show_icons=true&theme=dark)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AmberProof&layout=compact&theme=dark)
+- **[aif-forge](https://github.com/aif-forge)** — the organization behind the platform: consultation agents running in production, and the factory that builds them
+- **[council](https://github.com/aif-forge/council)** — a decision council without a chairman. Four models from four providers answer the same question under three framings, and a run refuses to start until the prediction has been written down first
+- **Automotive diagnostic agent** — AI assistant grounded in real DTC workshop experience, not scraped forum guesses. Internal, not public
 
 ## 📞 Contact & Links
 
-- 💼 **LinkedIn:** [linkedin.com/feed](https://www.linkedin.com/feed/?st=true)
-- ✉️ **Email:** stasbara@gmail.com
+- 💼 **LinkedIn:** [stasys-barakauskas](https://www.linkedin.com/in/stasys-barakauskas-77b962400/)
 - 🐙 **GitHub:** [@AmberProof](https://github.com/AmberProof)
 
 ---
